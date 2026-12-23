@@ -1,0 +1,25 @@
+{
+ "version": "4.7.0",
+ "date": "2026-12-24",
+ "minShell": "4.7.0",
+ "notes": [
+  "자동 업데이트: 새 버전이 나오면 게임 안에서 받아 바로 적용할 수 있습니다",
+  "업데이트 내역 보기와 이전 버전으로 되돌리기",
+  "버전이 바뀔 때마다 진행을 자동으로 백업합니다"
+ ],
+ "download": "https://github.com/orian88/mini-dungeon-party-updates/releases/latest",
+ "files": [
+  {
+   "name": "index.html",
+   "path": "files/4.7.0/index.html",
+   "size": 710547,
+   "sha256": "c82e74e771e3b196e717c38016195999f2ad933e677ab1452826c17970865aa4"
+  },
+  {
+   "name": "art.js",
+   "path": "files/art/848f6b0b1b5aef10.js",
+   "size": 22316804,
+   "sha256": "848f6b0b1b5aef1064bed1c3ab5269f927745be1bed63f2be49ba634b666d2fc"
+  }
+ ]
+}
