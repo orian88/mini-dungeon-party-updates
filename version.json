@@ -1,19 +1,19 @@
 {
- "version": "4.7.0",
+ "version": "4.8.0",
  "date": "2026-12-24",
  "minShell": "4.7.0",
  "notes": [
-  "자동 업데이트: 새 버전이 나오면 게임 안에서 받아 바로 적용할 수 있습니다",
-  "업데이트 내역 보기와 이전 버전으로 되돌리기",
-  "버전이 바뀔 때마다 진행을 자동으로 백업합니다"
+  "친구 · 랭킹: 친구 코드로 친구를 맺고 서로의 랭킹과 파티를 볼 수 있습니다",
+  "진행을 인터넷에 보관하고 다른 PC에서 이어서 할 수 있습니다 (켰을 때만)",
+  "더보기에 [친구 · 랭킹]과 [업데이트] 버튼 추가"
  ],
  "download": "https://github.com/orian88/mini-dungeon-party-updates/releases/latest",
  "files": [
   {
    "name": "index.html",
-   "path": "files/4.7.0/index.html",
-   "size": 710547,
-   "sha256": "c82e74e771e3b196e717c38016195999f2ad933e677ab1452826c17970865aa4"
+   "path": "files/4.8.0/index.html",
+   "size": 732515,
+   "sha256": "6ce8a34c0fa5ea2a12cf47a07e945f2c58a87f8ccf5e17f78674811e9e5102a5"
   },
   {
    "name": "art.js",
