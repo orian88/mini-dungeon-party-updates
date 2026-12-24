@@ -1,20 +1,19 @@
 {
- "version": "4.21.0",
+ "version": "4.22.0",
  "date": "2026-12-24",
  "minShell": "4.7.0",
  "notes": [
-  "얻은 아이템과 상자 내용이 화면 가운데에 잠깐 보이고 위로 떠오르며 사라집니다",
-  "큐브 제작: 재료를 더 넣으면 높은 레벨, 원하는 속성, 강화된 장비로 만들 수 있습니다",
-  "제작과 명품 제작을 한 번에 5개까지 할 수 있습니다",
-  "큐브 기원: 재료를 넣어 특성 계열, 높은 수치, 고유 특성을 노릴 수 있습니다"
+  "땅을 오른쪽 클릭하면 나오는 메뉴에 '게임 종료'와 '최소화'를 넣었습니다",
+  "영웅 머리 위에 체력과 MP 막대가 늘 보입니다 (설정에서 바꿀 수 있습니다)",
+  "유물 · 각성 창: 잘리던 수량을 고치고, 각성 탭에서 영웅을 한 줄에 한 명씩 능력치와 함께 보여 줍니다"
  ],
  "download": "https://github.com/orian88/mini-dungeon-party-updates/releases/latest",
  "files": [
   {
    "name": "index.html",
-   "path": "files/4.21.0/index.html",
-   "size": 1010115,
-   "sha256": "dae24e1ad6f44a27e1e5963e17fd9fdce746ac5752f13efe6ad069f5639a602e"
+   "path": "files/4.22.0/index.html",
+   "size": 1018102,
+   "sha256": "8b0116329a47d2c0d2ec2c7755dddd0c8e2367470ba797447d8e6e2bf9e295e1"
   },
   {
    "name": "art.js",
